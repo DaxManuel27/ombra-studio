@@ -1,0 +1,13 @@
+/* Each wrapper is the ellipse's box at its design position (as % of the 1440x900 frame);
+   the image overflows it by the blur radius, matching the Figma export. */
+.glow { position: absolute; z-index: -1; pointer-events: none; }
+.glow img { position: absolute; display: block; max-width: none; }
+
+.cream { left: 59.72%; top: -42.22%; width: 62.5%; height: 77.78%; }
+.cream img { left: -28.89%; top: -37.14%; width: 157.78%; height: 174.28%; }
+
+.coral { left: 75%; top: 68.89%; width: 38.89%; height: 51.11%; }
+.coral img { left: -42.86%; top: -52.17%; width: 185.72%; height: 204.34%; }
+
+.low { left: -15.28%; top: 84.44%; width: 48.61%; height: 44.44%; }
+.low img { left: -31.43%; top: -55%; width: 162.86%; height: 210%; }

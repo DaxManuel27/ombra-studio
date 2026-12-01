@@ -1,0 +1,27 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  border: 0;
+  font: 500 17px/normal var(--font-body);
+  font-variation-settings: "opsz" 14;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+
+.coral { background: var(--coral); color: var(--navy); }
+.coral:hover { background: #ff8591; }
+
+.cream { background: var(--cream); color: var(--navy); }
+.cream:hover { background: #fff; }
+
+.outline { background: transparent; color: var(--cream); border: 1px solid var(--cream); }
+.outline:hover { background: var(--cream); color: var(--navy); }
+
+@media (max-width: 420px) {
+  .btn { padding: 13px 22px; font-size: 16px; }
+}
